@@ -1,0 +1,47 @@
+Feature,Importance
+num__tenure,0.14000111745862928
+num__TotalCharges,0.12495927630271057
+cat__Contract_Month-to-month,0.0975172575579094
+num__MonthlyCharges,0.08575362455966162
+cat__OnlineSecurity_No,0.056622903352949644
+cat__TechSupport_No,0.04544473186021431
+cat__InternetService_Fiber optic,0.0452524207001493
+cat__PaymentMethod_Electronic check,0.038714654063750714
+cat__Contract_Two year,0.031959214917230895
+cat__InternetService_DSL,0.02106126464597471
+cat__OnlineBackup_No,0.01851219283825724
+cat__OnlineSecurity_Yes,0.01706803912523708
+cat__Contract_One year,0.016785593089651947
+cat__DeviceProtection_No,0.014806204241037898
+cat__PaperlessBilling_Yes,0.012711859899806364
+cat__PaperlessBilling_No,0.012513096102997596
+cat__TechSupport_Yes,0.011595251464895274
+cat__gender_Female,0.011009627155451427
+cat__MultipleLines_Yes,0.010467458960291021
+cat__gender_Male,0.010462604737195994
+cat__OnlineBackup_Yes,0.010398652253593411
+cat__MultipleLines_No,0.01029019661055824
+cat__Partner_No,0.009237683051100256
+cat__StreamingMovies_Yes,0.009034004760283453
+cat__StreamingMovies_No,0.008414831065388128
+cat__StreamingTV_Yes,0.008333284413894831
+cat__Partner_Yes,0.008182585434786739
+cat__StreamingTV_No,0.00787932435594344
+cat__PaymentMethod_Credit card (automatic),0.007802594056264344
+cat__PaymentMethod_Bank transfer (automatic),0.007438450107210309
+cat__Dependents_Yes,0.007436697195406361
+cat__SeniorCitizen_1,0.0074261655613553695
+cat__StreamingTV_No internet service,0.00741478918131734
+cat__SeniorCitizen_0,0.006825101151135389
+cat__Dependents_No,0.006797991414922017
+cat__DeviceProtection_Yes,0.006714345303348382
+cat__PaymentMethod_Mailed check,0.006127440890260649
+cat__InternetService_No,0.006006866074796433
+cat__OnlineBackup_No internet service,0.005632810484813297
+cat__StreamingMovies_No internet service,0.00561583621972457
+cat__TechSupport_No internet service,0.00556174390112852
+cat__DeviceProtection_No internet service,0.00528401349506488
+cat__OnlineSecurity_No internet service,0.004680768157507523
+cat__PhoneService_No,0.002884997314940848
+cat__PhoneService_Yes,0.002773677976135627
+cat__MultipleLines_No phone service,0.002586756535117378
